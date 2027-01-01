@@ -9,6 +9,8 @@ Cognitive debt is the gap between what a system does and why, and what the peopl
 3. It asks you about six questions, which you answer from memory.
 4. It writes a report showing which areas you understand least and how to close the gap.
 
+You need `git`. The GitHub command-line tool (`gh`) is optional and lets the agent read pull request discussions.
+
 ## Ideas that matter
 
 - The agent only reads what it reviews. It changes nothing there.
